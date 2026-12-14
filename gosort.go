@@ -1,5 +1,5 @@
 // Alan Makhmudov 251ADB106
-// Resources used: A Tour of Go (go.dev/tour); course lectures "12-go Introduction to Go" and "13-go Go basics" (DE0917); assignment text (WaitGroup and strconv hints); AI: Claude (Anthropic, Claude Code), conversation link: <ADD LINK>
+// Resources used: A Tour of Go (go.dev/tour); course lectures "12-go Introduction to Go" and "13-go Go basics" (DE0917); assignment text (WaitGroup and strconv hints); AI: Claude (Anthropic) via Claude Code CLI, no shareable link; prompt quoted in comments
 
 package main
 
